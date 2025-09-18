@@ -7,8 +7,8 @@
 <!-- the Compile on Save feature is turned off for the project. -->
 <!-- You can turn off the Compile on Save (or Deploy on Save) setting -->
 <!-- in the project's Project Properties dialog box.-->
-<project name="Linea_de_tiempo" default="default" basedir=".">
-    <description>Builds, tests, and runs the project Linea_de_tiempo.</description>
+<project name="linea_del_tiempo" default="default" basedir=".">
+    <description>Builds, tests, and runs the project linea_del_tiempo.</description>
     <import file="nbproject/build-impl.xml"/>
     <!--
 
@@ -58,7 +58,7 @@
 
     An example of overriding the target for project execution could look like this:
 
-        <target name="run" depends="Linea_de_tiempo-impl.jar">
+        <target name="run" depends="linea_del_tiempo-impl.jar">
             <exec dir="bin" executable="launcher.exe">
                 <arg file="${dist.jar}"/>
             </exec>
